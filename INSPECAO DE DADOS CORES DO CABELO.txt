@@ -1,0 +1,2826 @@
+INSPECAO DE CORES DO CABELO
+ProtagonistCreator_MZ.js:932 ======================================
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p01_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":20227,"partial":728,"opaque":4645}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "247,215,135,255",
+    "quantidade": 766
+  },
+  {
+    "rgba": "170,111,14,255",
+    "quantidade": 412
+  },
+  {
+    "rgba": "246,214,134,255",
+    "quantidade": 140
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "244,211,131,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "245,212,132,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "171,112,16,255",
+    "quantidade": 66
+  },
+  {
+    "rgba": "251,224,155,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "242,208,128,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "251,222,151,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "172,114,17,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "241,206,126,255",
+    "quantidade": 55
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p02_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19786,"partial":906,"opaque":4908}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 752
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 389
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 167
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 73
+  },
+  {
+    "rgba": "245,211,131,255",
+    "quantidade": 67
+  },
+  {
+    "rgba": "240,205,120,255",
+    "quantidade": 65
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 65
+  },
+  {
+    "rgba": "224,182,84,255",
+    "quantidade": 64
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "233,195,104,255",
+    "quantidade": 58
+  },
+  {
+    "rgba": "236,199,111,255",
+    "quantidade": 55
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p03_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17743,"partial":1303,"opaque":6554}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 252
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 666
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 466
+  },
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 228
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 187
+  },
+  {
+    "rgba": "245,212,132,255",
+    "quantidade": 149
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 95
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 94
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 90
+  },
+  {
+    "rgba": "241,205,120,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "244,210,127,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "239,203,118,255",
+    "quantidade": 79
+  },
+  {
+    "rgba": "211,162,54,255",
+    "quantidade": 73
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p04_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18572,"partial":1293,"opaque":5735}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 252
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 852
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 639
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 198
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 145
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 127
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 115
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 97
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "240,205,119,255",
+    "quantidade": 76
+  },
+  {
+    "rgba": "243,208,125,255",
+    "quantidade": 75
+  },
+  {
+    "rgba": "243,209,127,255",
+    "quantidade": 72
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 71
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p05_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19360,"partial":1712,"opaque":4528}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 397
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 334
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 194
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 154
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 103
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "244,210,128,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "243,208,126,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "248,218,145,255",
+    "quantidade": 77
+  },
+  {
+    "rgba": "249,219,150,255",
+    "quantidade": 74
+  },
+  {
+    "rgba": "242,207,123,255",
+    "quantidade": 73
+  },
+  {
+    "rgba": "241,205,120,255",
+    "quantidade": 73
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p06_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18623,"partial":932,"opaque":6045}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 729
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 240
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 216
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 169
+  },
+  {
+    "rgba": "243,208,125,255",
+    "quantidade": 111
+  },
+  {
+    "rgba": "245,211,131,255",
+    "quantidade": 108
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 97
+  },
+  {
+    "rgba": "239,203,118,255",
+    "quantidade": 94
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 93
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "221,176,75,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "233,194,104,255",
+    "quantidade": 81
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p07_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17169,"partial":970,"opaque":7461}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 854
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 489
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 403
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 229
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 169
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 156
+  },
+  {
+    "rgba": "246,213,132,255",
+    "quantidade": 134
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 113
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 106
+  },
+  {
+    "rgba": "239,203,118,255",
+    "quantidade": 98
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 83
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p08_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19484,"partial":611,"opaque":5505}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 953
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 502
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 157
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 139
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 134
+  },
+  {
+    "rgba": "250,221,152,255",
+    "quantidade": 105
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 85
+  },
+  {
+    "rgba": "202,149,32,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "235,197,107,255",
+    "quantidade": 75
+  },
+  {
+    "rgba": "238,202,115,255",
+    "quantidade": 75
+  },
+  {
+    "rgba": "212,164,56,255",
+    "quantidade": 71
+  },
+  {
+    "rgba": "240,204,119,255",
+    "quantidade": 65
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p09_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19458,"partial":1016,"opaque":5126}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 637
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 321
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 228
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 126
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 117
+  },
+  {
+    "rgba": "246,212,131,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "193,140,28,255",
+    "quantidade": 62
+  },
+  {
+    "rgba": "188,135,25,255",
+    "quantidade": 60
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 60
+  },
+  {
+    "rgba": "204,152,39,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 53
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p10_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18104,"partial":731,"opaque":6765}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 249
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 942
+  },
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 417
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 199
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 183
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 180
+  },
+  {
+    "rgba": "200,147,31,255",
+    "quantidade": 88
+  },
+  {
+    "rgba": "147,93,3,255",
+    "quantidade": 79
+  },
+  {
+    "rgba": "244,210,127,255",
+    "quantidade": 74
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "73,46,4,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "195,142,29,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 63
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p11_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":20102,"partial":922,"opaque":4576}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 581
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 316
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 192
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 147
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 88
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 85
+  },
+  {
+    "rgba": "240,204,119,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "244,211,129,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "218,173,70,255",
+    "quantidade": 51
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 49
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p12_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":21401,"partial":775,"opaque":3424}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 400
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 224
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 144
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 137
+  },
+  {
+    "rgba": "200,147,32,255",
+    "quantidade": 50
+  },
+  {
+    "rgba": "246,212,131,255",
+    "quantidade": 46
+  },
+  {
+    "rgba": "209,159,50,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "198,144,30,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "229,189,95,255",
+    "quantidade": 41
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 40
+  },
+  {
+    "rgba": "206,155,42,255",
+    "quantidade": 37
+  },
+  {
+    "rgba": "203,151,37,255",
+    "quantidade": 36
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p13_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18639,"partial":992,"opaque":5969}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 1128
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 453
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 396
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 203
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 124
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 101
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 82
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 61
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 56
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p14_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17190,"partial":652,"opaque":7758}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 1407
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 657
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 326
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 211
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 154
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 144
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 100
+  },
+  {
+    "rgba": "243,208,125,255",
+    "quantidade": 95
+  },
+  {
+    "rgba": "239,203,117,255",
+    "quantidade": 91
+  },
+  {
+    "rgba": "244,209,127,255",
+    "quantidade": 83
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 79
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p15_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18709,"partial":419,"opaque":1608}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 150
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 149
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 135
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 126
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 29
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 29
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 29
+  },
+  {
+    "rgba": "198,145,30,255",
+    "quantidade": 24
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 23
+  },
+  {
+    "rgba": "194,141,28,255",
+    "quantidade": 22
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 21
+  },
+  {
+    "rgba": "188,135,25,255",
+    "quantidade": 21
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p16_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19114,"partial":368,"opaque":1254}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 153
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 143
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 133
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 40
+  },
+  {
+    "rgba": "198,145,30,255",
+    "quantidade": 15
+  },
+  {
+    "rgba": "200,147,31,255",
+    "quantidade": 14
+  },
+  {
+    "rgba": "248,217,144,255",
+    "quantidade": 13
+  },
+  {
+    "rgba": "74,47,4,255",
+    "quantidade": 13
+  },
+  {
+    "rgba": "148,94,4,255",
+    "quantidade": 13
+  },
+  {
+    "rgba": "196,143,29,255",
+    "quantidade": 13
+  },
+  {
+    "rgba": "165,111,12,255",
+    "quantidade": 13
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Male/FG_FrontHair_p17_c2_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18151,"partial":1485,"opaque":5964}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 496
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 488
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 390
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 102
+  },
+  {
+    "rgba": "250,221,152,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "221,176,75,255",
+    "quantidade": 75
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 74
+  },
+  {
+    "rgba": "236,199,111,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "206,155,43,255",
+    "quantidade": 64
+  },
+  {
+    "rgba": "239,204,118,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "243,209,127,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 63
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p01_c2_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18301,"partial":1199,"opaque":6100}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 247
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 213
+  },
+  {
+    "rgba": "247,215,135,255",
+    "quantidade": 203
+  },
+  {
+    "rgba": "83,55,8,255",
+    "quantidade": 142
+  },
+  {
+    "rgba": "222,179,80,255",
+    "quantidade": 87
+  },
+  {
+    "rgba": "246,214,133,255",
+    "quantidade": 86
+  },
+  {
+    "rgba": "244,211,129,255",
+    "quantidade": 77
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "227,186,91,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "229,188,94,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "231,191,99,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "213,165,59,255",
+    "quantidade": 63
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p02_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19537,"partial":1235,"opaque":4828}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 528
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 269
+  },
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 238
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 132
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "249,219,150,255",
+    "quantidade": 64
+  },
+  {
+    "rgba": "193,140,28,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "241,206,123,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "87,56,5,255",
+    "quantidade": 48
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 47
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 46
+  },
+  {
+    "rgba": "223,179,80,255",
+    "quantidade": 45
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p03_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17785,"partial":1231,"opaque":6584}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 1238
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 384
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 255
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 172
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 158
+  },
+  {
+    "rgba": "245,211,131,255",
+    "quantidade": 71
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 64
+  },
+  {
+    "rgba": "213,165,58,255",
+    "quantidade": 60
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "200,147,31,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "242,208,124,255",
+    "quantidade": 49
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p04_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":15007,"partial":1071,"opaque":4658}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 725
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 462
+  },
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 206
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 152
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 58
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "220,175,74,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "203,151,36,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "212,164,56,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "219,173,71,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "239,203,116,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "237,199,111,255",
+    "quantidade": 52
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p05_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19291,"partial":959,"opaque":5350}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 996
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 434
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 388
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 132
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 110
+  },
+  {
+    "rgba": "202,149,34,255",
+    "quantidade": 74
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 72
+  },
+  {
+    "rgba": "244,211,129,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "243,209,126,255",
+    "quantidade": 60
+  },
+  {
+    "rgba": "203,151,36,255",
+    "quantidade": 50
+  },
+  {
+    "rgba": "230,190,97,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "232,192,100,255",
+    "quantidade": 48
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p06_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":20338,"partial":1489,"opaque":3773}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 429
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 217
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 215
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 162
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 109
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 72
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "212,164,56,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "206,155,42,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "217,170,66,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "208,157,46,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 52
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p07_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":16813,"partial":417,"opaque":3506}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 253
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 498
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 214
+  },
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 205
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 101
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 100
+  },
+  {
+    "rgba": "236,198,109,255",
+    "quantidade": 41
+  },
+  {
+    "rgba": "244,211,129,255",
+    "quantidade": 41
+  },
+  {
+    "rgba": "241,205,121,255",
+    "quantidade": 39
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 39
+  },
+  {
+    "rgba": "244,210,127,255",
+    "quantidade": 38
+  },
+  {
+    "rgba": "245,212,132,255",
+    "quantidade": 35
+  },
+  {
+    "rgba": "247,215,140,255",
+    "quantidade": 34
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p08_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18919,"partial":1511,"opaque":5170}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 757
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 198
+  },
+  {
+    "rgba": "242,207,123,255",
+    "quantidade": 110
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 109
+  },
+  {
+    "rgba": "218,172,69,255",
+    "quantidade": 102
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 100
+  },
+  {
+    "rgba": "236,199,110,255",
+    "quantidade": 95
+  },
+  {
+    "rgba": "219,174,72,255",
+    "quantidade": 91
+  },
+  {
+    "rgba": "237,200,112,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "232,193,102,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "233,194,104,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "241,205,121,255",
+    "quantidade": 86
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p09_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":19985,"partial":778,"opaque":4837}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 618
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 447
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 276
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 202
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "244,209,127,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "200,147,31,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "242,208,125,255",
+    "quantidade": 44
+  },
+  {
+    "rgba": "244,211,129,255",
+    "quantidade": 43
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p10_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18788,"partial":1354,"opaque":5458}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 452
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 328
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 290
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 189
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 99
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 99
+  },
+  {
+    "rgba": "73,47,4,255",
+    "quantidade": 90
+  },
+  {
+    "rgba": "239,203,117,255",
+    "quantidade": 78
+  },
+  {
+    "rgba": "249,219,150,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 67
+  },
+  {
+    "rgba": "248,218,147,255",
+    "quantidade": 65
+  },
+  {
+    "rgba": "238,201,114,255",
+    "quantidade": 55
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p11_c2_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":16866,"partial":1052,"opaque":7682}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 251
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 1014
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 825
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 318
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 263
+  },
+  {
+    "rgba": "148,93,3,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "202,150,33,255",
+    "quantidade": 77
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "240,205,120,255",
+    "quantidade": 67
+  },
+  {
+    "rgba": "238,202,115,255",
+    "quantidade": 67
+  },
+  {
+    "rgba": "232,193,102,255",
+    "quantidade": 66
+  },
+  {
+    "rgba": "243,209,126,255",
+    "quantidade": 65
+  },
+  {
+    "rgba": "231,191,98,255",
+    "quantidade": 64
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p12_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":15021,"partial":767,"opaque":4948}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 904
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 539
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 303
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 239
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 114
+  },
+  {
+    "rgba": "147,93,4,255",
+    "quantidade": 43
+  },
+  {
+    "rgba": "73,46,4,255",
+    "quantidade": 42
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 41
+  },
+  {
+    "rgba": "245,211,129,255",
+    "quantidade": 41
+  },
+  {
+    "rgba": "207,157,45,255",
+    "quantidade": 39
+  },
+  {
+    "rgba": "158,104,9,255",
+    "quantidade": 37
+  },
+  {
+    "rgba": "73,46,4,253",
+    "quantidade": 34
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p13_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":15339,"partial":533,"opaque":4864}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 574
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 535
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 310
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 195
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "243,209,127,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "243,208,125,255",
+    "quantidade": 47
+  },
+  {
+    "rgba": "236,198,110,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "242,207,124,255",
+    "quantidade": 44
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 44
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p14_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17948,"partial":859,"opaque":6793}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 824
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 784
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 621
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 191
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 100
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 96
+  },
+  {
+    "rgba": "244,210,128,255",
+    "quantidade": 80
+  },
+  {
+    "rgba": "197,144,30,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "203,151,35,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "241,205,121,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "240,204,119,255",
+    "quantidade": 50
+  },
+  {
+    "rgba": "200,147,31,255",
+    "quantidade": 49
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p15_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":13936,"partial":910,"opaque":5890}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "146,92,2,255",
+    "quantidade": 502
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 436
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 297
+  },
+  {
+    "rgba": "147,93,3,255",
+    "quantidade": 228
+  },
+  {
+    "rgba": "145,91,3,255",
+    "quantidade": 211
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 118
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 91
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "242,207,123,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "234,195,105,255",
+    "quantidade": 58
+  },
+  {
+    "rgba": "160,106,10,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "243,208,125,255",
+    "quantidade": 57
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p16_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":15682,"partial":1543,"opaque":3511}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 604
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 541
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 192
+  },
+  {
+    "rgba": "72,46,3,255",
+    "quantidade": 158
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 144
+  },
+  {
+    "rgba": "249,219,149,255",
+    "quantidade": 45
+  },
+  {
+    "rgba": "73,47,4,255",
+    "quantidade": 44
+  },
+  {
+    "rgba": "73,47,4,253",
+    "quantidade": 42
+  },
+  {
+    "rgba": "247,216,141,255",
+    "quantidade": 38
+  },
+  {
+    "rgba": "162,108,11,255",
+    "quantidade": 37
+  },
+  {
+    "rgba": "156,102,8,255",
+    "quantidade": 36
+  },
+  {
+    "rgba": "199,146,31,255",
+    "quantidade": 36
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p17_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":15967,"partial":737,"opaque":4032}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 582
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 392
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 322
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 217
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 104
+  },
+  {
+    "rgba": "245,212,131,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "237,200,112,255",
+    "quantidade": 43
+  },
+  {
+    "rgba": "202,149,34,255",
+    "quantidade": 40
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 40
+  },
+  {
+    "rgba": "249,219,149,255",
+    "quantidade": 40
+  },
+  {
+    "rgba": "238,202,115,255",
+    "quantidade": 38
+  },
+  {
+    "rgba": "228,187,92,255",
+    "quantidade": 37
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p18_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":16824,"partial":443,"opaque":3469}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 464
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 289
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 273
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 124
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 53
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 38
+  },
+  {
+    "rgba": "206,155,43,255",
+    "quantidade": 35
+  },
+  {
+    "rgba": "246,213,134,255",
+    "quantidade": 32
+  },
+  {
+    "rgba": "249,219,149,255",
+    "quantidade": 30
+  },
+  {
+    "rgba": "205,154,41,255",
+    "quantidade": 29
+  },
+  {
+    "rgba": "244,209,126,255",
+    "quantidade": 29
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 29
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p19_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18918,"partial":951,"opaque":5731}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 254
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 580
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 502
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 398
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 284
+  },
+  {
+    "rgba": "250,220,152,255",
+    "quantidade": 132
+  },
+  {
+    "rgba": "246,212,131,255",
+    "quantidade": 87
+  },
+  {
+    "rgba": "73,47,4,255",
+    "quantidade": 64
+  },
+  {
+    "rgba": "231,191,98,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "243,208,126,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "234,196,106,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "203,151,36,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "236,198,109,255",
+    "quantidade": 54
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p20_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":18274,"partial":973,"opaque":6353}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 641
+  },
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 571
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 442
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 206
+  },
+  {
+    "rgba": "225,182,84,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "147,93,3,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "250,221,152,255",
+    "quantidade": 54
+  },
+  {
+    "rgba": "222,178,78,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "243,208,124,255",
+    "quantidade": 52
+  },
+  {
+    "rgba": "245,211,130,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "244,209,127,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "230,190,97,255",
+    "quantidade": 48
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p21_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":16459,"partial":724,"opaque":3553}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 301
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 285
+  },
+  {
+    "rgba": "72,46,3,255",
+    "quantidade": 147
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 94
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "244,210,129,255",
+    "quantidade": 37
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 35
+  },
+  {
+    "rgba": "245,211,131,255",
+    "quantidade": 35
+  },
+  {
+    "rgba": "191,138,27,255",
+    "quantidade": 34
+  },
+  {
+    "rgba": "198,145,30,255",
+    "quantidade": 33
+  },
+  {
+    "rgba": "243,209,127,255",
+    "quantidade": 33
+  },
+  {
+    "rgba": "207,156,44,255",
+    "quantidade": 32
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p22_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x144
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":16004,"partial":1717,"opaque":3015}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 442
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 356
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 144
+  },
+  {
+    "rgba": "246,212,132,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 61
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "243,209,126,255",
+    "quantidade": 56
+  },
+  {
+    "rgba": "202,149,33,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "245,211,129,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "201,148,32,253",
+    "quantidade": 51
+  },
+  {
+    "rgba": "203,151,36,255",
+    "quantidade": 50
+  },
+  {
+    "rgba": "222,178,78,255",
+    "quantidade": 49
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: Face/Female/FG_FrontHair_p23_c1_m003.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":17126,"partial":1799,"opaque":6675}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "201,148,32,255",
+    "quantidade": 873
+  },
+  {
+    "rgba": "146,92,3,255",
+    "quantidade": 670
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 592
+  },
+  {
+    "rgba": "72,46,4,255",
+    "quantidade": 181
+  },
+  {
+    "rgba": "238,202,115,255",
+    "quantidade": 112
+  },
+  {
+    "rgba": "249,220,152,255",
+    "quantidade": 96
+  },
+  {
+    "rgba": "246,212,131,255",
+    "quantidade": 93
+  },
+  {
+    "rgba": "239,204,118,255",
+    "quantidade": 89
+  },
+  {
+    "rgba": "232,193,101,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "241,206,122,255",
+    "quantidade": 79
+  },
+  {
+    "rgba": "244,209,127,255",
+    "quantidade": 79
+  },
+  {
+    "rgba": "235,197,108,255",
+    "quantidade": 78
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: TV/Male/TV_FrontHair1_p01.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x192
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":24389,"partial":0,"opaque":3259}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 6
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "223,182,82,255",
+    "quantidade": 948
+  },
+  {
+    "rgba": "208,152,24,255",
+    "quantidade": 709
+  },
+  {
+    "rgba": "159,111,5,255",
+    "quantidade": 627
+  },
+  {
+    "rgba": "119,72,0,255",
+    "quantidade": 472
+  },
+  {
+    "rgba": "248,216,136,255",
+    "quantidade": 354
+  },
+  {
+    "rgba": "253,238,199,255",
+    "quantidade": 149
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: TV/Male/TV_FrontHair1_p01_c.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 144x192
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":27648}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 2
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 24389
+  },
+  {
+    "rgba": "252,203,10,255",
+    "quantidade": 3259
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: SV/Male/SV_FrontHair_p01.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 576x384
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":192510,"partial":0,"opaque":28674}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 6
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "119,72,0,255",
+    "quantidade": 7344
+  },
+  {
+    "rgba": "223,182,82,255",
+    "quantidade": 7128
+  },
+  {
+    "rgba": "208,152,24,255",
+    "quantidade": 6318
+  },
+  {
+    "rgba": "159,111,5,255",
+    "quantidade": 4914
+  },
+  {
+    "rgba": "248,216,136,255",
+    "quantidade": 1782
+  },
+  {
+    "rgba": "253,238,199,255",
+    "quantidade": 1188
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: SV/Male/SV_FrontHair_p01_c.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 576x384
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":221184}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 2
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 192510
+  },
+  {
+    "rgba": "252,203,10,255",
+    "quantidade": 28674
+  }
+]
+ProtagonistCreator_MZ.js:1187 ARQUIVO: grad_hair.png
+ProtagonistCreator_MZ.js:1191 DIMENSOES: 256x96
+ProtagonistCreator_MZ.js:1196 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":24576}
+ProtagonistCreator_MZ.js:1201 CORES UNICAS: 8377
+ProtagonistCreator_MZ.js:1206 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "0,0,0,255",
+    "quantidade": 1389
+  },
+  {
+    "rgba": "1,0,0,255",
+    "quantidade": 173
+  },
+  {
+    "rgba": "0,0,1,255",
+    "quantidade": 130
+  },
+  {
+    "rgba": "1,1,1,255",
+    "quantidade": 125
+  },
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 92
+  },
+  {
+    "rgba": "0,1,0,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "2,2,2,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "3,3,3,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "254,254,254,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "6,6,6,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "3,1,0,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "2,1,0,255",
+    "quantidade": 46
+  }
+]
+ProtagonistCreator_MZ.js:1212 FAIXAS DA PALETA: [
+  {
+    "faixa": 1,
+    "y": 2,
+    "cores": [
+      "#ffffff",
+      "#e6d4a7",
+      "#ac8a3a",
+      "#4d330b",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 2,
+    "y": 6,
+    "cores": [
+      "#ffffff",
+      "#fadd92",
+      "#d19912",
+      "#623700",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 3,
+    "y": 10,
+    "cores": [
+      "#ffffff",
+      "#f6d9a9",
+      "#b67d44",
+      "#422502",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 4,
+    "y": 14,
+    "cores": [
+      "#ffffff",
+      "#a1815b",
+      "#77472d",
+      "#2d120a",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 5,
+    "y": 18,
+    "cores": [
+      "#f3fafa",
+      "#6cb2ab",
+      "#277c66",
+      "#062c2c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 6,
+    "y": 22,
+    "cores": [
+      "#fdf1f3",
+      "#cf4e65",
+      "#9e0338",
+      "#3c0001",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 7,
+    "y": 26,
+    "cores": [
+      "#ffffff",
+      "#ebebeb",
+      "#bebebe",
+      "#434343",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 8,
+    "y": 30,
+    "cores": [
+      "#ffffff",
+      "#b6b6e3",
+      "#8991d9",
+      "#2a145b",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 9,
+    "y": 34,
+    "cores": [
+      "#ffffff",
+      "#b9e1e4",
+      "#2dc1b6",
+      "#104546",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 10,
+    "y": 38,
+    "cores": [
+      "#ffffff",
+      "#b9d1e3",
+      "#2c96c9",
+      "#1c215c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 11,
+    "y": 42,
+    "cores": [
+      "#ffffff",
+      "#a0ae32",
+      "#70793e",
+      "#253314",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 12,
+    "y": 46,
+    "cores": [
+      "#fcfdfc",
+      "#e7e6e7",
+      "#b59cb6",
+      "#4e414f",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 13,
+    "y": 50,
+    "cores": [
+      "#ffffff",
+      "#bf7979",
+      "#892c3e",
+      "#3f0e0c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 14,
+    "y": 54,
+    "cores": [
+      "#f4f6fb",
+      "#6a80b5",
+      "#244e80",
+      "#060e2e",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 15,
+    "y": 58,
+    "cores": [
+      "#ffffff",
+      "#fda9b9",
+      "#ed7a96",
+      "#631f30",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 16,
+    "y": 62,
+    "cores": [
+      "#ffffff",
+      "#be8dd3",
+      "#884da4",
+      "#3a1841",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 17,
+    "y": 66,
+    "cores": [
+      "#fef1df",
+      "#ff801e",
+      "#cf5600",
+      "#562300",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 18,
+    "y": 70,
+    "cores": [
+      "#f3e4f8",
+      "#a84eda",
+      "#7830c4",
+      "#230437",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 19,
+    "y": 74,
+    "cores": [
+      "#f4cc93",
+      "#c37b34",
+      "#964602",
+      "#3d2300",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 20,
+    "y": 78,
+    "cores": [
+      "#ffffff",
+      "#adadad",
+      "#7e7e7e",
+      "#1c1c1c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 21,
+    "y": 82,
+    "cores": [
+      "#ffffff",
+      "#bcd8b9",
+      "#769172",
+      "#2e3e2c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 22,
+    "y": 86,
+    "cores": [
+      "#8c8f93",
+      "#2a4678",
+      "#012e5b",
+      "#00031f",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 23,
+    "y": 90,
+    "cores": [
+      "#a8f493",
+      "#5dbb25",
+      "#1d7b02",
+      "#000900",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 24,
+    "y": 94,
+    "cores": [
+      "#cfd2ce",
+      "#464c46",
+      "#1f211f",
+      "#010101",
+      "#000000"
+    ]
+  }
+]
+ProtagonistCreator_MZ.js:1005 ======================================
+ProtagonistCreator_MZ.js:1006 RESUMO COMPLETO:
+ProtagonistCreator_MZ.js:1007 {
+  "Face/Male/FG_FrontHair_p01_c1_m003.png": {
+    "name": "Face/Male / FG_FrontHair_p01_c1_m003.png",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transparent": 20227,
+      "partial": 728,
+      "opaque": 4645
+    },
+    "uniqueColors": 255,
+    "topColors": [
+      {
+        "rgba": "247,215,135,255",
+        "quantidade": 766
+      },
+      {
+        "rgba": "170,111,14,255",
+        "quantidade": 412
+      },
+      {
+        "rgba": "246,214,134,255",
+        "quantidade": 140
+      },
+      {
+        "rgba": "246,213,133,255",
+        "quantidade": 81
+      },
+      {
+        "rgba": "244,211,131,255",
+        "quantidade": 70
+      },
+      {
+        "rgba": "245,212,132,255",
+        "quantidade": 68
+      },
+      {
+        "rgba": "171,112,16,255",
+        "quantidade": 66
+      },
+      {
+        "rgba": "251,224,155,255",
+        "quantidade": 59
+      },
+      {
+        "rgba": "242,208,128,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "251,222,151,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "172,114,17,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "241,206,126,255",
+        "quantidade": 55
+      }
+    ]
+  },
+  "Face/Male/FG_FrontHair_p02_c1_m003.png": {
+    "name": "Face/Male / FG_FrontHair_p02_c1_m003.png",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transparent": 19786,
+      "partial": 906,
+      "opaque": 4908
+    },
+    "uniqueColors": 253,
+    "topColors": [
+      {
+        "rgba": "201,148,32,255",
+        "quantidade": 752
+      },
+      {
+        "rgba": "246,213,133,255",
+        "quantidade": 389
+      },
+      {
+        "rgba": "146,92,3,255",
+        "quantidade": 167
+      },
+      {
+        "rgba": "72,46,4,255",
+        "quantidade": 80
+      },
+      {
+        "rgba": "244,210,129,255",
+        "quantidade": 73
+      },
+      {
+        "rgba": "245,211,131,255",
+        "quantidade": 67
+      },
+      {
+        "rgba": "240,205,120,255",
+        "quantidade": 65
+      },
+      {
+        "rgba": "242,207,124,255",
+        "quantidade": 65
+      },
+      {
+        "rgba": "224,182,84,255",
+        "quantidade": 64
+      },
+      {
+        "rgba": "241,206,122,255",
+        "quantidade": 59
+      },
+      {
+        "rgba": "233,195,104,255",
+        "quantidade": 58
+      },
+      {
+        "rgba": "236,199,111,255",
+        "quantidade": 55
+      }
+    ]
+  },
+  "Face/Male/FG_FrontHair_p03_c1_m003.png": {
+    "name": "Face/Male / FG_FrontHair_p03_c1_m003.png",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transparent": 17743,
+      "partial": 1303,
+      "opaque": 6554
+    },
+    "uniqueColors": 252,
+    "topColors": [
+      {
+        "rgba": "201,148,32,255",
+        "quantidade": 666
+      },
+      {
+        "rgba": "246,213,133,255",
+        "quantidade": 466
+      },
+      {
+        "rgba": "146,92,2,255",
+        "quantidade": 228
+      },
+      {
+        "rgba": "72,46,4,255",
+        "quantidade": 187
+      },
+      {
+        "rgba": "245,212,132,255",
+        "quantidade": 149
+      },
+      {
+        "rgba": "244,210,129,255",
+        "quantidade": 95
+      },
+      {
+        "rgba": "242,207,124,255",
+        "quantidade": 94
+      },
+      {
+        "rgba": "245,211,130,255",
+        "quantidade": 90
+      },
+      {
+        "rgba": "241,205,120,255",
+        "quantidade": 81
+      },
+      {
+        "rgba": "244,210,127,255",
+        "quantidade": 80
+      },
+      {
+        "rgba": "239,203,118,255",
+        "quantidade": 79
+      },
+      {
+        "rgba": "211,162,54,255",
+        "quantidade": 73
+      }
+    ]
+  },
+  "Face/Male/FG_FrontHair_p04_c1_m003.png": {
+    "name": "Face/Male / FG_FrontHair_p04_c1_m003.png",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transparent": 18572,
+      "partial": 1293,
+      "opaque": 5735
+    },
+    "uniqueColors": 252,
+    "topColors": [
+      {
+        "rgba": "246,213,133,255",
+        "quantidade": 852
+      },
+      {
+        "rgba": "201,148,32,255",
+        "quantidade": 639
+      },
+      {
+        "rgba": "146,92,3,255",
+        "quantidade": 198
+      },
+      {
+        "rgba": "246,212,132,255",
+        "quantidade": 145
+      },
+      {
+        "rgba": "244,210,129,255",
+        "quantidade": 127
+      },
+      {
+        "rgba": "72,46,4,255",
+        "quantidade": 115
+      },
+      {
+        "rgba": "245,211,130,255",
+        "quantidade": 97
+      },
+      {
+        "rgba": "250,220,152,255",
+        "quantidade": 84
+      },
+      {
+        "rgba": "240,205,119,255",
+        "quantidade": 76
+      },
+      {
+        "rgba": "243,208,125,255",
+        "quantidade": 75
+      },
+      {
+        "rgba": "243,209,127,255",
+        "quantidade": 72
+      },
+      {
+        "rgba": "241,206,122,255",
+        "quantidade": 71
+      }
+    ]
+  },
+  "Face/Male/FG_FrontHair_p05_c1_m003.png": {
+    "name": "Face/Male / FG_FrontHair_p05_c1_m003.png",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transpa
+ProtagonistCreator_MZ.js:1027 COMPARACAO: TV/Male/TV_FrontHair1_p01.png x TV/Male/TV_FrontHair1_p01_c.png DIMENSOES IGUAIS: true
+ProtagonistCreator_MZ.js:1027 COMPARACAO: SV/Male/SV_FrontHair_p01.png x SV/Male/SV_FrontHair_p01_c.png DIMENSOES IGUAIS: true
+ProtagonistCreator_MZ.js:1039 INSPECAO FINALIZADA.
