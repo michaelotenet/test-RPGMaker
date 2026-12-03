@@ -25,6 +25,10 @@
  * @text Diagnosticar dimensões das imagens
  * @desc Analisa dimensões e arquivos complementares do Generator.
  *
+ * @command InspectHairColorData
+ * @text Inspecionar dados de cores do cabelo
+ * @desc Analisa pixels, transparência, máscaras e paleta do cabelo.
+ *
  * @param GenderVariableId
  * @text Variável do modelo corporal
  * @type variable
@@ -895,6 +899,329 @@ PluginManager.registerCommand(
         $gameMessage.add(
             "Diagnostico concluido. Consulte o console F8."
         );
+    }
+);
+
+
+PluginManager.registerCommand(
+    pluginName,
+    "InspectHairColorData",
+    () => {
+        const fs = require("fs");
+        const path = require("path");
+
+        const mainDir = path.dirname(
+            process.mainModule.filename
+        );
+
+        const candidates = [
+            path.join(process.cwd(), "img", "generator"),
+            path.join(process.cwd(), "www", "img", "generator"),
+            path.join(mainDir, "img", "generator"),
+            path.resolve(mainDir, "..", "img", "generator"),
+            path.resolve(mainDir, "..", "..", "www", "img", "generator")
+        ];
+
+        const root = candidates.find(dir =>
+            fs.existsSync(path.join(dir, "Face")) &&
+            fs.existsSync(path.join(dir, "TV"))
+        );
+
+        console.log("======================================");
+        console.log("INSPECAO DE CORES DO CABELO");
+        console.log("======================================");
+
+        if (!root) {
+            console.error("Generator nao encontrado.");
+            $gameMessage.add("Generator nao encontrado.");
+            return;
+        }
+
+        const samples = [
+            {
+                name: "Face",
+                file: "Face/Male/FG_FrontHair_p01_c1_m003.png"
+            },
+            {
+                name: "TV Base",
+                file: "TV/Male/TV_FrontHair1_p01.png"
+            },
+            {
+                name: "TV Mascara",
+                file: "TV/Male/TV_FrontHair1_p01_c.png"
+            },
+            {
+                name: "SV Base",
+                file: "SV/Male/SV_FrontHair_p01.png"
+            },
+            {
+                name: "SV Mascara",
+                file: "SV/Male/SV_FrontHair_p01_c.png"
+            },
+            {
+                name: "Paleta",
+                file: "grad_hair.png"
+            }
+        ];
+
+        const results = {};
+        let pending = samples.length;
+
+        function finish() {
+            pending--;
+
+            if (pending !== 0) {
+                return;
+            }
+
+            console.log("======================================");
+            console.log("RESUMO COMPLETO:");
+            console.log(
+                JSON.stringify(results, null, 2)
+            );
+
+            const pairs = [
+                [
+                    "TV/Male/TV_FrontHair1_p01.png",
+                    "TV/Male/TV_FrontHair1_p01_c.png"
+                ],
+                [
+                    "SV/Male/SV_FrontHair_p01.png",
+                    "SV/Male/SV_FrontHair_p01_c.png"
+                ]
+            ];
+
+            for (const pair of pairs) {
+                const base = results[pair[0]];
+                const mask = results[pair[1]];
+
+                if (base && mask && base.width && mask.width) {
+                    console.log(
+                        "COMPARACAO:",
+                        pair[0],
+                        "x",
+                        pair[1],
+                        "DIMENSOES IGUAIS:",
+                        base.width === mask.width &&
+                        base.height === mask.height
+                    );
+                }
+            }
+
+            console.log("INSPECAO FINALIZADA.");
+
+            $gameMessage.add(
+                "Inspecao de cores concluida. Consulte F8."
+            );
+        }
+
+        function hexColor(r, g, b) {
+            return "#" + [r, g, b]
+                .map(value =>
+                    value.toString(16).padStart(2, "0")
+                )
+                .join("");
+        }
+
+        for (const sample of samples) {
+            const fullPath = path.join(root, sample.file);
+
+            if (!fs.existsSync(fullPath)) {
+                results[sample.file] = {
+                    error: "Arquivo nao encontrado"
+                };
+
+                finish();
+                continue;
+            }
+
+            try {
+                const buffer = fs.readFileSync(fullPath);
+                const img = new Image();
+
+                img.onload = function() {
+                    try {
+                        const canvas =
+                            document.createElement("canvas");
+
+                        canvas.width = img.naturalWidth;
+                        canvas.height = img.naturalHeight;
+
+                        const ctx = canvas.getContext("2d", {
+                            willReadFrequently: true
+                        });
+
+                        ctx.drawImage(img, 0, 0);
+
+                        const pixels = ctx.getImageData(
+                            0,
+                            0,
+                            canvas.width,
+                            canvas.height
+                        ).data;
+
+                        const colors = new Map();
+
+                        const alpha = {
+                            transparent: 0,
+                            partial: 0,
+                            opaque: 0
+                        };
+
+                        for (let i = 0; i < pixels.length; i += 4) {
+                            const r = pixels[i];
+                            const g = pixels[i + 1];
+                            const b = pixels[i + 2];
+                            const a = pixels[i + 3];
+
+                            if (a === 0) {
+                                alpha.transparent++;
+                                continue;
+                            }
+
+                            if (a === 255) {
+                                alpha.opaque++;
+                            } else {
+                                alpha.partial++;
+                            }
+
+                            const key =
+                                r + "," + g + "," + b + "," + a;
+
+                            colors.set(
+                                key,
+                                (colors.get(key) || 0) + 1
+                            );
+                        }
+
+                        const topColors = Array.from(
+                            colors.entries()
+                        )
+                        .sort((a, b) => b[1] - a[1])
+                        .slice(0, 12)
+                        .map(entry => ({
+                            rgba: entry[0],
+                            quantidade: entry[1]
+                        }));
+
+                        const result = {
+                            name: sample.name,
+                            width: canvas.width,
+                            height: canvas.height,
+                            alpha: alpha,
+                            uniqueColors: colors.size,
+                            topColors: topColors
+                        };
+
+                        if (sample.name === "Paleta") {
+                            const rows = [];
+
+                            const positions = [
+                                0, 64, 128, 192, 255
+                            ];
+
+                            for (
+                                let y = 2;
+                                y < canvas.height;
+                                y += 4
+                            ) {
+                                const samplesAtRow = [];
+
+                                for (const x of positions) {
+                                    if (x >= canvas.width) {
+                                        continue;
+                                    }
+
+                                    const index =
+                                        (y * canvas.width + x) * 4;
+
+                                    samplesAtRow.push(
+                                        hexColor(
+                                            pixels[index],
+                                            pixels[index + 1],
+                                            pixels[index + 2]
+                                        )
+                                    );
+                                }
+
+                                rows.push({
+                                    faixa: rows.length + 1,
+                                    y: y,
+                                    cores: samplesAtRow
+                                });
+                            }
+
+                            result.paletteBands = rows;
+                        }
+
+                        results[sample.file] = result;
+
+                        console.group(
+                            "ARQUIVO: " + sample.file
+                        );
+
+                        console.log(
+                            "DIMENSOES:",
+                            canvas.width + "x" + canvas.height
+                        );
+
+                        console.log(
+                            "TRANSPARENCIA:",
+                            JSON.stringify(alpha)
+                        );
+
+                        console.log(
+                            "CORES UNICAS:",
+                            colors.size
+                        );
+
+                        console.log(
+                            "CORES MAIS FREQUENTES:",
+                            JSON.stringify(topColors, null, 2)
+                        );
+
+                        if (result.paletteBands) {
+                            console.log(
+                                "FAIXAS DA PALETA:",
+                                JSON.stringify(
+                                    result.paletteBands,
+                                    null,
+                                    2
+                                )
+                            );
+                        }
+
+                        console.groupEnd();
+
+                    } catch (error) {
+                        results[sample.file] = {
+                            error: error.message
+                        };
+                    }
+
+                    finish();
+                };
+
+                img.onerror = function() {
+                    results[sample.file] = {
+                        error: "Falha ao carregar imagem"
+                    };
+
+                    finish();
+                };
+
+                img.src =
+                    "data:image/png;base64," +
+                    buffer.toString("base64");
+
+            } catch (error) {
+                results[sample.file] = {
+                    error: error.message
+                };
+
+                finish();
+            }
+        }
     }
 );
 
