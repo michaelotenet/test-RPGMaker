@@ -1,0 +1,975 @@
+INSPECAO DE CORES DO CABELO
+ProtagonistCreator_MZ.js:932 ======================================
+ProtagonistCreator_MZ.js:1159 ARQUIVO: Face/Male/FG_FrontHair_p01_c1_m003.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 160x160
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":20227,"partial":728,"opaque":4645}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 255
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "247,215,135,255",
+    "quantidade": 766
+  },
+  {
+    "rgba": "170,111,14,255",
+    "quantidade": 412
+  },
+  {
+    "rgba": "246,214,134,255",
+    "quantidade": 140
+  },
+  {
+    "rgba": "246,213,133,255",
+    "quantidade": 81
+  },
+  {
+    "rgba": "244,211,131,255",
+    "quantidade": 70
+  },
+  {
+    "rgba": "245,212,132,255",
+    "quantidade": 68
+  },
+  {
+    "rgba": "171,112,16,255",
+    "quantidade": 66
+  },
+  {
+    "rgba": "251,224,155,255",
+    "quantidade": 59
+  },
+  {
+    "rgba": "242,208,128,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "251,222,151,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "172,114,17,255",
+    "quantidade": 57
+  },
+  {
+    "rgba": "241,206,126,255",
+    "quantidade": 55
+  }
+]
+ProtagonistCreator_MZ.js:1159 ARQUIVO: TV/Male/TV_FrontHair1_p01.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 144x192
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":24389,"partial":0,"opaque":3259}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 6
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "223,182,82,255",
+    "quantidade": 948
+  },
+  {
+    "rgba": "208,152,24,255",
+    "quantidade": 709
+  },
+  {
+    "rgba": "159,111,5,255",
+    "quantidade": 627
+  },
+  {
+    "rgba": "119,72,0,255",
+    "quantidade": 472
+  },
+  {
+    "rgba": "248,216,136,255",
+    "quantidade": 354
+  },
+  {
+    "rgba": "253,238,199,255",
+    "quantidade": 149
+  }
+]
+ProtagonistCreator_MZ.js:1159 ARQUIVO: TV/Male/TV_FrontHair1_p01_c.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 144x192
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":27648}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 2
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 24389
+  },
+  {
+    "rgba": "252,203,10,255",
+    "quantidade": 3259
+  }
+]
+ProtagonistCreator_MZ.js:1159 ARQUIVO: SV/Male/SV_FrontHair_p01.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 576x384
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":192510,"partial":0,"opaque":28674}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 6
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "119,72,0,255",
+    "quantidade": 7344
+  },
+  {
+    "rgba": "223,182,82,255",
+    "quantidade": 7128
+  },
+  {
+    "rgba": "208,152,24,255",
+    "quantidade": 6318
+  },
+  {
+    "rgba": "159,111,5,255",
+    "quantidade": 4914
+  },
+  {
+    "rgba": "248,216,136,255",
+    "quantidade": 1782
+  },
+  {
+    "rgba": "253,238,199,255",
+    "quantidade": 1188
+  }
+]
+ProtagonistCreator_MZ.js:1159 ARQUIVO: SV/Male/SV_FrontHair_p01_c.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 576x384
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":221184}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 2
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 192510
+  },
+  {
+    "rgba": "252,203,10,255",
+    "quantidade": 28674
+  }
+]
+ProtagonistCreator_MZ.js:1159 ARQUIVO: grad_hair.png
+ProtagonistCreator_MZ.js:1163 DIMENSOES: 256x96
+ProtagonistCreator_MZ.js:1168 TRANSPARENCIA: {"transparent":0,"partial":0,"opaque":24576}
+ProtagonistCreator_MZ.js:1173 CORES UNICAS: 8377
+ProtagonistCreator_MZ.js:1178 CORES MAIS FREQUENTES: [
+  {
+    "rgba": "0,0,0,255",
+    "quantidade": 1389
+  },
+  {
+    "rgba": "1,0,0,255",
+    "quantidade": 173
+  },
+  {
+    "rgba": "0,0,1,255",
+    "quantidade": 130
+  },
+  {
+    "rgba": "1,1,1,255",
+    "quantidade": 125
+  },
+  {
+    "rgba": "255,255,255,255",
+    "quantidade": 92
+  },
+  {
+    "rgba": "0,1,0,255",
+    "quantidade": 84
+  },
+  {
+    "rgba": "2,2,2,255",
+    "quantidade": 69
+  },
+  {
+    "rgba": "3,3,3,255",
+    "quantidade": 63
+  },
+  {
+    "rgba": "254,254,254,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "6,6,6,255",
+    "quantidade": 55
+  },
+  {
+    "rgba": "3,1,0,255",
+    "quantidade": 49
+  },
+  {
+    "rgba": "2,1,0,255",
+    "quantidade": 46
+  }
+]
+ProtagonistCreator_MZ.js:1184 FAIXAS DA PALETA: [
+  {
+    "faixa": 1,
+    "y": 2,
+    "cores": [
+      "#ffffff",
+      "#e6d4a7",
+      "#ac8a3a",
+      "#4d330b",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 2,
+    "y": 6,
+    "cores": [
+      "#ffffff",
+      "#fadd92",
+      "#d19912",
+      "#623700",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 3,
+    "y": 10,
+    "cores": [
+      "#ffffff",
+      "#f6d9a9",
+      "#b67d44",
+      "#422502",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 4,
+    "y": 14,
+    "cores": [
+      "#ffffff",
+      "#a1815b",
+      "#77472d",
+      "#2d120a",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 5,
+    "y": 18,
+    "cores": [
+      "#f3fafa",
+      "#6cb2ab",
+      "#277c66",
+      "#062c2c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 6,
+    "y": 22,
+    "cores": [
+      "#fdf1f3",
+      "#cf4e65",
+      "#9e0338",
+      "#3c0001",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 7,
+    "y": 26,
+    "cores": [
+      "#ffffff",
+      "#ebebeb",
+      "#bebebe",
+      "#434343",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 8,
+    "y": 30,
+    "cores": [
+      "#ffffff",
+      "#b6b6e3",
+      "#8991d9",
+      "#2a145b",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 9,
+    "y": 34,
+    "cores": [
+      "#ffffff",
+      "#b9e1e4",
+      "#2dc1b6",
+      "#104546",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 10,
+    "y": 38,
+    "cores": [
+      "#ffffff",
+      "#b9d1e3",
+      "#2c96c9",
+      "#1c215c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 11,
+    "y": 42,
+    "cores": [
+      "#ffffff",
+      "#a0ae32",
+      "#70793e",
+      "#253314",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 12,
+    "y": 46,
+    "cores": [
+      "#fcfdfc",
+      "#e7e6e7",
+      "#b59cb6",
+      "#4e414f",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 13,
+    "y": 50,
+    "cores": [
+      "#ffffff",
+      "#bf7979",
+      "#892c3e",
+      "#3f0e0c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 14,
+    "y": 54,
+    "cores": [
+      "#f4f6fb",
+      "#6a80b5",
+      "#244e80",
+      "#060e2e",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 15,
+    "y": 58,
+    "cores": [
+      "#ffffff",
+      "#fda9b9",
+      "#ed7a96",
+      "#631f30",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 16,
+    "y": 62,
+    "cores": [
+      "#ffffff",
+      "#be8dd3",
+      "#884da4",
+      "#3a1841",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 17,
+    "y": 66,
+    "cores": [
+      "#fef1df",
+      "#ff801e",
+      "#cf5600",
+      "#562300",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 18,
+    "y": 70,
+    "cores": [
+      "#f3e4f8",
+      "#a84eda",
+      "#7830c4",
+      "#230437",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 19,
+    "y": 74,
+    "cores": [
+      "#f4cc93",
+      "#c37b34",
+      "#964602",
+      "#3d2300",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 20,
+    "y": 78,
+    "cores": [
+      "#ffffff",
+      "#adadad",
+      "#7e7e7e",
+      "#1c1c1c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 21,
+    "y": 82,
+    "cores": [
+      "#ffffff",
+      "#bcd8b9",
+      "#769172",
+      "#2e3e2c",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 22,
+    "y": 86,
+    "cores": [
+      "#8c8f93",
+      "#2a4678",
+      "#012e5b",
+      "#00031f",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 23,
+    "y": 90,
+    "cores": [
+      "#a8f493",
+      "#5dbb25",
+      "#1d7b02",
+      "#000900",
+      "#000000"
+    ]
+  },
+  {
+    "faixa": 24,
+    "y": 94,
+    "cores": [
+      "#cfd2ce",
+      "#464c46",
+      "#1f211f",
+      "#010101",
+      "#000000"
+    ]
+  }
+]
+ProtagonistCreator_MZ.js:977 ======================================
+ProtagonistCreator_MZ.js:978 RESUMO COMPLETO:
+ProtagonistCreator_MZ.js:979 {
+  "Face/Male/FG_FrontHair_p01_c1_m003.png": {
+    "name": "Face",
+    "width": 160,
+    "height": 160,
+    "alpha": {
+      "transparent": 20227,
+      "partial": 728,
+      "opaque": 4645
+    },
+    "uniqueColors": 255,
+    "topColors": [
+      {
+        "rgba": "247,215,135,255",
+        "quantidade": 766
+      },
+      {
+        "rgba": "170,111,14,255",
+        "quantidade": 412
+      },
+      {
+        "rgba": "246,214,134,255",
+        "quantidade": 140
+      },
+      {
+        "rgba": "246,213,133,255",
+        "quantidade": 81
+      },
+      {
+        "rgba": "244,211,131,255",
+        "quantidade": 70
+      },
+      {
+        "rgba": "245,212,132,255",
+        "quantidade": 68
+      },
+      {
+        "rgba": "171,112,16,255",
+        "quantidade": 66
+      },
+      {
+        "rgba": "251,224,155,255",
+        "quantidade": 59
+      },
+      {
+        "rgba": "242,208,128,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "251,222,151,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "172,114,17,255",
+        "quantidade": 57
+      },
+      {
+        "rgba": "241,206,126,255",
+        "quantidade": 55
+      }
+    ]
+  },
+  "TV/Male/TV_FrontHair1_p01.png": {
+    "name": "TV Base",
+    "width": 144,
+    "height": 192,
+    "alpha": {
+      "transparent": 24389,
+      "partial": 0,
+      "opaque": 3259
+    },
+    "uniqueColors": 6,
+    "topColors": [
+      {
+        "rgba": "223,182,82,255",
+        "quantidade": 948
+      },
+      {
+        "rgba": "208,152,24,255",
+        "quantidade": 709
+      },
+      {
+        "rgba": "159,111,5,255",
+        "quantidade": 627
+      },
+      {
+        "rgba": "119,72,0,255",
+        "quantidade": 472
+      },
+      {
+        "rgba": "248,216,136,255",
+        "quantidade": 354
+      },
+      {
+        "rgba": "253,238,199,255",
+        "quantidade": 149
+      }
+    ]
+  },
+  "TV/Male/TV_FrontHair1_p01_c.png": {
+    "name": "TV Mascara",
+    "width": 144,
+    "height": 192,
+    "alpha": {
+      "transparent": 0,
+      "partial": 0,
+      "opaque": 27648
+    },
+    "uniqueColors": 2,
+    "topColors": [
+      {
+        "rgba": "255,255,255,255",
+        "quantidade": 24389
+      },
+      {
+        "rgba": "252,203,10,255",
+        "quantidade": 3259
+      }
+    ]
+  },
+  "SV/Male/SV_FrontHair_p01.png": {
+    "name": "SV Base",
+    "width": 576,
+    "height": 384,
+    "alpha": {
+      "transparent": 192510,
+      "partial": 0,
+      "opaque": 28674
+    },
+    "uniqueColors": 6,
+    "topColors": [
+      {
+        "rgba": "119,72,0,255",
+        "quantidade": 7344
+      },
+      {
+        "rgba": "223,182,82,255",
+        "quantidade": 7128
+      },
+      {
+        "rgba": "208,152,24,255",
+        "quantidade": 6318
+      },
+      {
+        "rgba": "159,111,5,255",
+        "quantidade": 4914
+      },
+      {
+        "rgba": "248,216,136,255",
+        "quantidade": 1782
+      },
+      {
+        "rgba": "253,238,199,255",
+        "quantidade": 1188
+      }
+    ]
+  },
+  "SV/Male/SV_FrontHair_p01_c.png": {
+    "name": "SV Mascara",
+    "width": 576,
+    "height": 384,
+    "alpha": {
+      "transparent": 0,
+      "partial": 0,
+      "opaque": 221184
+    },
+    "uniqueColors": 2,
+    "topColors": [
+      {
+        "rgba": "255,255,255,255",
+        "quantidade": 192510
+      },
+      {
+        "rgba": "252,203,10,255",
+        "quantidade": 28674
+      }
+    ]
+  },
+  "grad_hair.png": {
+    "name": "Paleta",
+    "width": 256,
+    "height": 96,
+    "alpha": {
+      "transparent": 0,
+      "partial": 0,
+      "opaque": 24576
+    },
+    "uniqueColors": 8377,
+    "topColors": [
+      {
+        "rgba": "0,0,0,255",
+        "quantidade": 1389
+      },
+      {
+        "rgba": "1,0,0,255",
+        "quantidade": 173
+      },
+      {
+        "rgba": "0,0,1,255",
+        "quantidade": 130
+      },
+      {
+        "rgba": "1,1,1,255",
+        "quantidade": 125
+      },
+      {
+        "rgba": "255,255,255,255",
+        "quantidade": 92
+      },
+      {
+        "rgba": "0,1,0,255",
+        "quantidade": 84
+      },
+      {
+        "rgba": "2,2,2,255",
+        "quantidade": 69
+      },
+      {
+        "rgba": "3,3,3,255",
+        "quantidade": 63
+      },
+      {
+        "rgba": "254,254,254,255",
+        "quantidade": 55
+      },
+      {
+        "rgba": "6,6,6,255",
+        "quantidade": 55
+      },
+      {
+        "rgba": "3,1,0,255",
+        "quantidade": 49
+      },
+      {
+        "rgba": "2,1,0,255",
+        "quantidade": 46
+      }
+    ],
+    "paletteBands": [
+      {
+        "faixa": 1,
+        "y": 2,
+        "cores": [
+          "#ffffff",
+          "#e6d4a7",
+          "#ac8a3a",
+          "#4d330b",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 2,
+        "y": 6,
+        "cores": [
+          "#ffffff",
+          "#fadd92",
+          "#d19912",
+          "#623700",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 3,
+        "y": 10,
+        "cores": [
+          "#ffffff",
+          "#f6d9a9",
+          "#b67d44",
+          "#422502",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 4,
+        "y": 14,
+        "cores": [
+          "#ffffff",
+          "#a1815b",
+          "#77472d",
+          "#2d120a",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 5,
+        "y": 18,
+        "cores": [
+          "#f3fafa",
+          "#6cb2ab",
+          "#277c66",
+          "#062c2c",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 6,
+        "y": 22,
+        "cores": [
+          "#fdf1f3",
+          "#cf4e65",
+          "#9e0338",
+          "#3c0001",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 7,
+        "y": 26,
+        "cores": [
+          "#ffffff",
+          "#ebebeb",
+          "#bebebe",
+          "#434343",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 8,
+        "y": 30,
+        "cores": [
+          "#ffffff",
+          "#b6b6e3",
+          "#8991d9",
+          "#2a145b",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 9,
+        "y": 34,
+        "cores": [
+          "#ffffff",
+          "#b9e1e4",
+          "#2dc1b6",
+          "#104546",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 10,
+        "y": 38,
+        "cores": [
+          "#ffffff",
+          "#b9d1e3",
+          "#2c96c9",
+          "#1c215c",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 11,
+        "y": 42,
+        "cores": [
+          "#ffffff",
+          "#a0ae32",
+          "#70793e",
+          "#253314",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 12,
+        "y": 46,
+        "cores": [
+          "#fcfdfc",
+          "#e7e6e7",
+          "#b59cb6",
+          "#4e414f",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 13,
+        "y": 50,
+        "cores": [
+          "#ffffff",
+          "#bf7979",
+          "#892c3e",
+          "#3f0e0c",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 14,
+        "y": 54,
+        "cores": [
+          "#f4f6fb",
+          "#6a80b5",
+          "#244e80",
+          "#060e2e",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 15,
+        "y": 58,
+        "cores": [
+          "#ffffff",
+          "#fda9b9",
+          "#ed7a96",
+          "#631f30",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 16,
+        "y": 62,
+        "cores": [
+          "#ffffff",
+          "#be8dd3",
+          "#884da4",
+          "#3a1841",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 17,
+        "y": 66,
+        "cores": [
+          "#fef1df",
+          "#ff801e",
+          "#cf5600",
+          "#562300",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 18,
+        "y": 70,
+        "cores": [
+          "#f3e4f8",
+          "#a84eda",
+          "#7830c4",
+          "#230437",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 19,
+        "y": 74,
+        "cores": [
+          "#f4cc93",
+          "#c37b34",
+          "#964602",
+          "#3d2300",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 20,
+        "y": 78,
+        "cores": [
+          "#ffffff",
+          "#adadad",
+          "#7e7e7e",
+          "#1c1c1c",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 21,
+        "y": 82,
+        "cores": [
+          "#ffffff",
+          "#bcd8b9",
+          "#769172",
+          "#2e3e2c",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 22,
+        "y": 86,
+        "cores": [
+          "#8c8f93",
+          "#2a4678",
+          "#012e5b",
+          "#00031f",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 23,
+        "y": 90,
+        "cores": [
+          "#a8f493",
+          "#5dbb25",
+          "#1d7b02",
+          "#000900",
+          "#000000"
+        ]
+      },
+      {
+        "faixa": 24,
+        "y": 94,
+        "cores": [
+          "#cfd2ce",
+          "#464c46",
+          "#1f211f",
+          "#010101",
+          "#000000"
+        ]
+      }
+    ]
+  }
+}
+ProtagonistCreator_MZ.js:999 COMPARACAO: TV/Male/TV_FrontHair1_p01.png x TV/Male/TV_FrontHair1_p01_c.png DIMENSOES IGUAIS: true
+ProtagonistCreator_MZ.js:999 COMPARACAO: SV/Male/SV_FrontHair_p01.png x SV/Male/SV_FrontHair_p01_c.png DIMENSOES IGUAIS: true
+ProtagonistCreator_MZ.js:1011 INSPECAO FINALIZADA.
